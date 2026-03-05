@@ -1,0 +1,133 @@
+# Root .gitignore for LeadPulse mono-repo
+
+## IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+## OS
+Thumbs.db
+.DS_Store
+
+## Git
+.git/
+
+# ============================================================================
+# BACKEND (.NET)
+# ============================================================================
+
+## Build results
+LeadPulse_API/**/bin/
+LeadPulse_API/**/obj/
+LeadPulse_API/**/Debug/
+LeadPulse_API/**/Release/
+LeadPulse_API/**/.vs/
+LeadPulse_API/**/.vscode/
+
+## Rider
+LeadPulse_API/**/.idea/
+LeadPulse_API/**/*.sln.iml
+
+## Visual Studio
+LeadPulse_API/**/.vs/
+LeadPulse_API/**/*.rsuser
+LeadPulse_API/**/*.suo
+LeadPulse_API/**/*.user
+LeadPulse_API/**/*.userosscache
+LeadPulse_API/**/*.sln.docstates
+
+## Entity Framework
+LeadPulse_API/**/Migrations.json
+
+## Logs
+LeadPulse_API/**/logs/
+LeadPulse_API/**/*.log
+
+## NuGet
+LeadPulse_API/**/*.nupkg
+LeadPulse_API/**/*.snupkg
+LeadPulse_API/**/.nuget/
+
+## Database
+LeadPulse_API/**/*.db
+LeadPulse_API/**/*.mdf
+LeadPulse_API/**/*.ldf
+
+## Environment files
+LeadPulse_API/**/appsettings.Local.json
+LeadPulse_API/**/appsettings.*.json
+!appsettings.Development.json
+!appsettings.json
+
+# ============================================================================
+# FRONTEND (Angular)
+# ============================================================================
+
+## Dependencies
+team-lead-tracker/node_modules/
+team-lead-tracker/package-lock.json
+
+## Angular build
+team-lead-tracker/.angular/
+team-lead-tracker/dist/
+team-lead-tracker/build/
+
+## IDE
+team-lead-tracker/.vscode/
+team-lead-tracker/.idea/
+
+## Environment files
+team-lead-tracker/src/environments/environment.local.ts
+team-lead-tracker/src/environments/environment.*.ts
+!team-lead-tracker/src/environments/environment.ts
+!team-lead-tracker/src/environments/environment.prod.ts
+
+## Testing
+team-lead-tracker/karma.conf.js
+team-lead-tracker/.nyc_output/
+team-lead-tracker/coverage/
+
+## Logs
+team-lead-tracker/npm-debug.log*
+team-lead-tracker/yarn-debug.log*
+team-lead-tracker/yarn-error.log*
+
+## OS files
+team-lead-tracker/.DS_Store
+team-lead-tracker/Thumbs.db
+
+## Temporary files
+team-lead-tracker/**/*.tmp
+team-lead-tracker/**/*.temp
+team-lead-tracker/**/.temp/
+
+# ============================================================================
+# GENERAL
+# ============================================================================
+
+## Temporary files
+*.tmp
+*.temp
+.temp/
+
+## Swap files
+*.swp
+*.swo
+
+## MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+## Windows
+Thumbs.db
+ehthumbs.db
+
+## Environment
+.env
+.env.local
+.env.*.local
